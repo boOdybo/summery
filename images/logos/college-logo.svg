@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <defs>
+    <radialGradient id="grad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#0f0728" />
+    </radialGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#00f0ff" />
+    </linearGradient>
+  </defs>
+  <rect width="200" height="200" rx="100" fill="url(#grad)" stroke="url(#glow)" stroke-width="4" />
+  <circle cx="100" cy="100" r="70" fill="none" stroke="#ffffff" stroke-width="1" stroke-dasharray="4 4" opacity="0.3" />
+  <path d="M100 65 L135 80 L100 95 L65 80 Z" fill="none" stroke="#a855f7" stroke-width="3" stroke-linejoin="round" />
+  <path d="M80 87 L80 120 C 80 128, 120 128, 120 120 L120 87" fill="none" stroke="#a855f7" stroke-width="3" stroke-linecap="round" />
+  <path d="M135 80 L135 110" fill="none" stroke="#00f0ff" stroke-width="2" />
+  <circle cx="135" cy="110" r="3" fill="#00f0ff" />
+  <text x="100" y="155" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="bold" fill="#ffffff" text-anchor="middle" letter-spacing="1">FACULTY OF TECH</text>
+  <text x="100" y="170" font-family="system-ui, -apple-system, sans-serif" font-size="9" fill="#00f0ff" text-anchor="middle" font-weight="bold">كلية التكنولوجيا</text>
+</svg>

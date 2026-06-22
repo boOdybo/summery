@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="100%" height="100%">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#00f0ff" stroke-width="0.5" opacity="0.15" />
+    </pattern>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#02141f" />
+      <stop offset="100%" stop-color="#010a10" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="400" fill="url(#bg)" />
+  <rect width="600" height="400" fill="url(#grid)" />
+  <rect x="20" y="20" width="560" height="360" rx="12" fill="none" stroke="#00f0ff" stroke-width="2" opacity="0.6" />
+  <rect x="80" y="60" width="440" height="280" rx="8" fill="#052030" fill-opacity="0.6" stroke="#00f0ff" stroke-width="3" />
+  <path d="M 90 70 L 510 330 M 130 70 L 510 290 M 170 70 L 510 250 M 210 70 L 510 210 M 250 70 L 510 170 M 290 70 L 510 130" 
+        fill="none" stroke="#00f0ff" stroke-width="0.75" opacity="0.1" />
+  <path d="M 150 150 L 150 250 L 220 320" fill="none" stroke="#ffaa00" stroke-width="1.5" opacity="0.7" />
+  <path d="M 450 150 L 450 250 L 380 320" fill="none" stroke="#ffaa00" stroke-width="1.5" opacity="0.7" />
+  <path d="M 280 280 L 320 280" fill="none" stroke="#00f0ff" stroke-width="3" opacity="0.8" />
+  <circle cx="150" cy="150" r="4" fill="#ffaa00" stroke="#ffffff" stroke-width="1" />
+  <circle cx="220" cy="320" r="4" fill="#ffaa00" stroke="#ffffff" stroke-width="1" />
+  <circle cx="450" cy="150" r="4" fill="#ffaa00" stroke="#ffffff" stroke-width="1" />
+  <circle cx="380" cy="320" r="4" fill="#ffaa00" stroke="#ffffff" stroke-width="1" />
+  <circle cx="95" cy="75" r="8" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" />
+  <circle cx="95" cy="75" r="4" fill="#111" />
+  <circle cx="505" cy="75" r="8" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" />
+  <circle cx="505" cy="75" r="4" fill="#111" />
+  <circle cx="95" cy="325" r="8" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" />
+  <circle cx="95" cy="325" r="4" fill="#111" />
+  <circle cx="505" cy="325" r="8" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.7" />
+  <circle cx="505" cy="325" r="4" fill="#111" />
+  <text x="300" y="315" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="bold" fill="#00f0ff" text-anchor="middle" letter-spacing="2">PCB BOTTOM LAYER (GND PLANE)</text>
+  <text x="300" y="330" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#ffaa00" text-anchor="middle" font-weight="bold">الوجه السفلي للوحة (المستوى الأرضي)</text>
+</svg>
