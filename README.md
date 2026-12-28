@@ -1,9 +1,19 @@
-# Autonomous AI Service Robot Platform — Presentation Version
+# Autonomous AI Service Robot Platform — Summary Presentation
 
-An existing interactive presentation version describing a robotics platform combining embedded systems, AI, and engineering. This repository is kept distinct from other presentation versions; preserve team attribution and existing asset rights. No deployed-system or performance claim is made.
+**Robotics project · alternate presentation version**
 
-## View the website
+A preserved interactive summary presentation describing the service-robot platform and the combination of AI, embedded systems and engineering.
 
-[View the existing GitHub Pages site](https://boodybo.github.io/summery/).
+## Presentation coverage
 
-To inspect the static version locally, open `index.html` in a modern browser and retain the adjacent asset paths. Keep existing source attributions and review third-party licensing before redistribution.
+- Interactive static project overview.
+- Related visual presentation assets.
+- Alternate presentation version in the same project family.
+
+## View the existing presentation
+
+[Open the published site](https://boodybo.github.io/summery/) or open [`index.html`](index.html) locally in a modern browser. Keep the adjacent asset structure intact.
+
+## Project scope and attribution
+
+This is a second presentation version, not another built robot. See [robot platform presentation](https://github.com/boOdybo/robo). Preserve team credits and media rights; no deployment or performance claim.
